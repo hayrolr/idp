@@ -1,0 +1,4 @@
+# Base configuration for the 'tcidp' application.
+spring:
+  application:
+    name: tcidp

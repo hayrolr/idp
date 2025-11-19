@@ -1,0 +1,9 @@
+spring:
+  cloud:
+    config:
+      discovery:
+        enabled: true
+        service-id: tcconfig
+      fail-fast: true
+  config:
+    import: "configserver:"

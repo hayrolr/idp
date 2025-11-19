@@ -1,0 +1,7 @@
+spring:
+  cloud:
+    config:
+      discovery:
+        enabled: false
+      uri: http://tcconfig:8888
+      fail-fast: true
